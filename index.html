@@ -1,0 +1,904 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="zh-TW"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;Duke &amp; Abby — Wedding Invitation&lt;/title&gt;</p>
+<p class="p1">&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1">&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
+<p class="p1">&lt;link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Noto+Serif+TC:wght@300;400;500&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--gold: #d4a373;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--sage: #8da399;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--champagne: #C9A876;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--caramel: #A87B4E;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--latte: #D8C3A5;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--ivory: #F2E8D8;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--terracotta: #C1693C;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--burgundy: #7A2E2E;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--choco: #4A2E22;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--bg: #faf7f2;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--text-dark: #3a2e25;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--text-mid: #6b5744;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--radius: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--shadow-soft: 0 8px 32px rgba(100,70,40,.10), 0 2px 8px rgba(100,70,40,.07);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--shadow-card: 0 12px 40px rgba(100,70,40,.13), 0 2px 12px rgba(100,70,40,.08);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>html { scroll-behavior: smooth; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Noto Serif TC', 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--bg);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-dark);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow-x: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── NAVBAR ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>nav {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: fixed; top: 0; left: 0; right: 0; z-index: 100;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 0 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: 64px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(250,247,242,.72);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>backdrop-filter: blur(18px) saturate(160%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>-webkit-backdrop-filter: blur(18px) saturate(160%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-bottom: 1px solid rgba(212,163,115,.18);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 2px 24px rgba(100,70,40,.07);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-logo {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.25rem; font-weight: 400; letter-spacing: .12em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--caramel); text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-links { display: flex; gap: 2.2rem; list-style: none; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-links a {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Noto Serif TC', serif; font-size: .78rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 400; letter-spacing: .14em; text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-mid); text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: color .25s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>white-space: nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-links a:hover { color: var(--gold); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-toggle span { width: 24px; height: 1.5px; background: var(--caramel); display: block; transition: .3s; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── HERO ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#hero {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: 100vh; min-height: 600px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative; display: flex; align-items: center; justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-bg {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute; inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: url('https://i.postimg.cc/g047Ct2Y/26-05-05JC5L9471.jpg') center/cover no-repeat;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-overlay {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute; inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(180deg, rgba(42,28,18,.38) 0%, rgba(42,28,18,.22) 50%, rgba(42,28,18,.52) 100%);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-content {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative; z-index: 1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align: center; color: #fff; padding: 2rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; flex-direction: column; align-items: center; gap: 1.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-date-tag {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: .82rem; letter-spacing: .36em; text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(255,255,255,.82);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(255,255,255,.3);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: .38rem 1.4rem; border-radius: 100px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>backdrop-filter: blur(6px);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-names {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: clamp(3.4rem, 10vw, 6.5rem);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300; letter-spacing: .06em; line-height: 1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-shadow: 0 2px 24px rgba(0,0,0,.28);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-amp { color: var(--latte); font-style: italic; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-tagline {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: clamp(.82rem, 2.2vw, 1.05rem);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-style: italic; font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(255,255,255,.88); letter-spacing: .04em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width: 540px; line-height: 1.7;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-shadow: 0 1px 8px rgba(0,0,0,.22);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-divider {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 60px; height: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(90deg, transparent, rgba(255,255,255,.6), transparent);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-scroll {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute; bottom: 2.4rem; left: 50%; transform: translateX(-50%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; flex-direction: column; align-items: center; gap: .5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(255,255,255,.65); font-size: .7rem; letter-spacing: .2em; text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>animation: bounce 2.4s infinite;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-scroll::after {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content: ''; width: 1px; height: 36px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(180deg, rgba(255,255,255,.6), transparent);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(6px)} }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── SECTIONS ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>section { padding: 6rem 1.5rem; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section-inner { max-width: 960px; margin: 0 auto; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section-label {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: .74rem; letter-spacing: .38em; text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--sage); margin-bottom: .7rem; display: block;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section-title {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: clamp(2rem, 5vw, 3rem); font-weight: 400;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--choco); letter-spacing: .06em; line-height: 1.2;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 3rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.ornament {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; gap: 1.2rem; margin-bottom: 1.6rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.ornament::before, .ornament::after {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content: ''; flex: 1; height: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(90deg, transparent, var(--latte), transparent);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.ornament span {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.2rem; color: var(--gold); letter-spacing: .1em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── COUNTDOWN ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#countdown-section {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(135deg, var(--choco) 0%, #2a1c12 100%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 5rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.countdown-wrap { text-align: center; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.countdown-title {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: clamp(1.1rem,3vw,1.5rem); font-weight: 300; letter-spacing: .22em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--latte); text-transform: uppercase; margin-bottom: 2.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.countdown-grid {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; justify-content: center; align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 0; flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cd-unit {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; flex-direction: column; align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,.97);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: var(--radius);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 8px 40px rgba(0,0,0,.22), 0 2px 8px rgba(0,0,0,.14), inset 0 1px 0 rgba(255,255,255,.9);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 1.6rem 2rem 1.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>min-width: 90px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cd-unit + .cd-unit { margin-left: 1px; border-radius: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cd-unit:first-child { border-radius: var(--radius) 0 0 var(--radius); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cd-unit:last-child { border-radius: 0 var(--radius) var(--radius) 0; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cd-sep {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 1px; height: 60px; align-self: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(180deg, transparent, rgba(212,163,115,.5), transparent);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-shrink: 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cd-num {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: clamp(2.6rem, 6vw, 3.8rem); font-weight: 300; line-height: 1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--choco); letter-spacing: -.01em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-shadow: 0 1px 0 rgba(255,255,255,.8);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cd-label {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Noto Serif TC', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: .62rem; letter-spacing: .22em; text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--caramel); margin-top: .5rem; font-weight: 400;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cd-sub {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: .72rem; color: rgba(255,255,255,.55); letter-spacing: .2em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 2.4rem; text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── ABOUT CARDS ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#about { background: var(--bg); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.story-grid {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: grid; grid-template-columns: 1fr 1px 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 0 3rem; align-items: start;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@media(max-width:640px) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.story-grid { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.story-divider { display: none; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.story-divider { background: linear-gradient(180deg,transparent,var(--latte),transparent); width:1px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.story-card { padding: 2rem 0; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.story-role {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: .72rem; letter-spacing: .3em; text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--sage); margin-bottom: .6rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.story-name {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: clamp(1.6rem,4vw,2.2rem); font-weight: 400; color: var(--choco);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 1rem; letter-spacing: .04em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.story-text {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: .88rem; line-height: 2; color: var(--text-mid); font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── WEDDING INFO ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#details { background: #f5efe7; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.vcard-grid {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 1.6rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.vcard {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: #fff; border-radius: var(--radius);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: var(--shadow-card);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 2.4rem 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; flex-direction: column; gap: .9rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-top: 3px solid var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: transform .25s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.vcard:hover { transform: translateY(-4px); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.vcard-icon {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 44px; height: 44px; border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(135deg,var(--latte),var(--champagne));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.3rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.vcard-label {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: .68rem; letter-spacing: .28em; text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--sage);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.vcard-title {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.4rem; font-weight: 500; color: var(--choco);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.vcard-body {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: .84rem; color: var(--text-mid); line-height: 1.85; font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.vcard-body .nowrap { white-space: nowrap; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── DRESS CODE ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#dresscode { background: var(--bg); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dc-wrap { display: flex; flex-direction: column; gap: 2rem; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dc-group-title {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: .72rem; letter-spacing: .28em; text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--caramel); margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dc-swatches {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; flex-wrap: wrap; gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.swatch {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; gap: .7rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: #fff; border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: .7rem 1.1rem; box-shadow: var(--shadow-soft);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.swatch-dot {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 32px; height: 32px; border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 2px 8px rgba(0,0,0,.13); flex-shrink: 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.swatch-info { display: flex; flex-direction: column; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.swatch-name { font-size: .8rem; color: var(--text-dark); font-weight: 400; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.swatch-hex { font-family: 'Cormorant Garamond',serif; font-size: .72rem; color: var(--text-mid); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── TRANSPORTATION ACCORDION ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#transport { background: #f5efe7; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.accordion { display: flex; flex-direction: column; gap: .8rem; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.acc-item {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: #fff; border-radius: var(--radius);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: var(--shadow-soft); overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.acc-trigger {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 100%; display: flex; align-items: center; justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 1.3rem 1.6rem; cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: none; background: none; text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Noto Serif TC', serif; font-size: .9rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-dark); font-weight: 400; letter-spacing: .04em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: background .2s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.acc-trigger:hover { background: rgba(212,163,115,.06); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.acc-icon {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 28px; height: 28px; border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(135deg,var(--latte),var(--champagne));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: .8rem; color: var(--choco); flex-shrink: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: transform .3s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.acc-item.open .acc-icon { transform: rotate(180deg); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.acc-body {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-height: 0; overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: max-height .4s cubic-bezier(.4,0,.2,1), padding .3s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 0 1.6rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: .85rem; color: var(--text-mid); line-height: 1.9; font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.acc-item.open .acc-body { max-height: 600px; padding: .2rem 1.6rem 1.4rem; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.acc-body .nowrap { white-space: nowrap; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.acc-body ul { list-style: none; padding: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.acc-body ul li { padding: .3rem 0; display: flex; gap: .5rem; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.acc-body ul li::before { content: '—'; color: var(--gold); flex-shrink:0; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── RSVP FORM ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#rsvp { background: var(--choco); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#rsvp .section-label { color: var(--latte); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#rsvp .section-title { color: #fff; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#rsvp .ornament::before, #rsvp .ornament::after {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(90deg,transparent,rgba(212,163,115,.4),transparent);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#rsvp .ornament span { color: var(--latte); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-card {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,.06); border: 1px solid rgba(212,163,115,.2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: var(--radius); padding: 2.8rem 2.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>backdrop-filter: blur(8px);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@media(max-width:580px) { .form-row { grid-template-columns: 1fr; } }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-group { display: flex; flex-direction: column; gap: .5rem; margin-bottom: 1.4rem; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-label {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: .7rem; letter-spacing: .26em; text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--latte);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-label span { font-family: 'Noto Serif TC',serif; font-size: .72rem; margin-right: .4rem; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-input, .form-select, .form-textarea {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,.09); border: 1px solid rgba(212,163,115,.25);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 10px; padding: .85rem 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Noto Serif TC', serif; font-size: .88rem; color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>outline: none; transition: border .2s, background .2s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>-webkit-appearance: none; appearance: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-input::placeholder, .form-textarea::placeholder { color: rgba(255,255,255,.35); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-input:focus, .form-select:focus, .form-textarea:focus {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-color: var(--gold); background: rgba(255,255,255,.13);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-select option { color: var(--text-dark); background: #fff; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-textarea { resize: vertical; min-height: 90px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.conditional-fields { transition: opacity .3s, max-height .4s; overflow: hidden; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.conditional-fields.hidden { max-height: 0; opacity: 0; pointer-events: none; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.conditional-fields.visible { max-height: 600px; opacity: 1; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn-submit {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 100%; padding: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(135deg, var(--gold), var(--champagne));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: none; border-radius: 12px; cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.1rem; letter-spacing: .18em; text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--choco); font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 4px 24px rgba(212,163,115,.3);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: transform .2s, box-shadow .2s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: .6rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(212,163,115,.4); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn-submit:active { transform: translateY(0); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-success {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: none; text-align: center; padding: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.2rem; color: var(--latte); letter-spacing: .08em; line-height: 1.8;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-success.show { display: block; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── FOOTER ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>footer {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: #1e1208; padding: 3rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: .85rem; letter-spacing: .1em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(255,255,255,.35);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>footer strong { color: var(--latte); font-weight: 400; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── MOBILE NAV ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@media(max-width:700px) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-links { display: none; position: fixed; top: 64px; left: 0; right: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(250,247,242,.96); backdrop-filter: blur(18px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column; align-items: center; padding: 1.5rem 0 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 1.6rem; border-bottom: 1px solid rgba(212,163,115,.15);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 8px 32px rgba(100,70,40,.1);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-links.open { display: flex; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-toggle { display: flex; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cd-unit { padding: 1.2rem 1.3rem 1rem; min-width: 66px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cd-num { font-size: clamp(2rem,8vw,2.8rem); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.form-card { padding: 1.8rem 1.2rem; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── UTILITIES ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nowrap { white-space: nowrap; }</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- NAVBAR --&gt;</p>
+<p class="p1">&lt;nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;a class="nav-logo" href="#hero"&gt;Duke &amp; Abby&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;ul class="nav-links" id="navLinks"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#about"&gt;關於我們&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#details"&gt;婚禮詳情&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#rsvp"&gt;出席回函&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;button class="nav-toggle" id="navToggle" aria-label="選單"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/button&gt;</p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- HERO --&gt;</p>
+<p class="p1">&lt;section id="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-bg"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-overlay"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="hero-date-tag"&gt;September 26, 2026 · Taipei&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1 class="hero-names"&gt;Duke &lt;span class="hero-amp"&gt;&amp;&lt;/span&gt; Abby&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="hero-divider"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="hero-tagline"&gt;"Love does not consist in gazing at each other, but in looking outward together in the same direction."&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="hero-divider"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-scroll"&gt;Scroll&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- COUNTDOWN --&gt;</p>
+<p class="p1">&lt;section id="countdown-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="countdown-wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="countdown-title"&gt;Distance to the Wedding&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="countdown-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cd-unit"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="cd-num" id="cd-days"&gt;000&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="cd-label"&gt;Days&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cd-sep"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cd-unit"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="cd-num" id="cd-hours"&gt;00&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="cd-label"&gt;Hours&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cd-sep"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cd-unit"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="cd-num" id="cd-mins"&gt;00&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="cd-label"&gt;Minutes&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cd-sep"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cd-unit"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="cd-num" id="cd-secs"&gt;00&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="cd-label"&gt;Seconds&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="cd-sub"&gt;2026 · 09 · 26 · 12:00 PM&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- ABOUT --&gt;</p>
+<p class="p1">&lt;section id="about"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;span class="section-label"&gt;About Us&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 class="section-title"&gt;關於我們&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="ornament"&gt;&lt;span&gt;✦&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="story-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="story-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="story-role"&gt;The Groom · 新郎&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="story-name"&gt;Duke&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="story-text"&gt;願以此生，牽你的手，走過每一個平凡而珍貴的日子。你是我每天醒來最想看見的風景。&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="story-divider"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="story-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="story-role"&gt;The Bride · 新娘&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="story-name"&gt;Abby&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="story-text"&gt;謝謝你讓我知道，原來愛是一起往同一個方向眺望，而不只是凝視著彼此。&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="ornament" style="margin-top:3rem"&gt;&lt;span&gt;❧&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p style="text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.05rem;color:var(--text-mid);font-style:italic;line-height:2;max-width:540px;margin:0 auto;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>誠摯邀請您蒞臨見證我們的幸福時刻，與我們共同留下這一生最美的記憶。</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- WEDDING DETAILS --&gt;</p>
+<p class="p1">&lt;section id="details"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;span class="section-label"&gt;Wedding Details&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 class="section-title"&gt;婚禮詳情&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="ornament"&gt;&lt;span&gt;✦&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="vcard-grid"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- 日期時間 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="vcard"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vcard-icon"&gt;📅&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vcard-label"&gt;Date &amp; Time&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vcard-title"&gt;2026年9月26日&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vcard-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="nowrap"&gt;11:30 – 12:00　餐前迎賓&lt;/span&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="nowrap"&gt;12:00　準時開席&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- 地點 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="vcard"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vcard-icon"&gt;🏛️&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vcard-label"&gt;Venue · 地點&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vcard-title"&gt;&lt;span class="nowrap"&gt;台北寒舍艾美酒店&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vcard-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="nowrap"&gt;Le Méridien Taipei&lt;/span&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="nowrap"&gt;台北市信義區松仁路38號&lt;/span&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="nowrap"&gt;No.38, Songren Rd., Xinyi Dist.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- Dress Code --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="vcard"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vcard-icon"&gt;👗&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vcard-label"&gt;Dress Code&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vcard-title"&gt;Smart Elegant&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vcard-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>請參考下方色票，&lt;br&gt;選擇符合氛圍的穿搭色系。&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span style="color:var(--gold);font-size:.8rem;"&gt;請勿著白色或全黑正裝。&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- DRESS CODE --&gt;</p>
+<p class="p1">&lt;section id="dresscode"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;span class="section-label"&gt;Dress Code&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 class="section-title"&gt;婚禮穿搭色系&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="ornament"&gt;&lt;span&gt;✦&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="dc-wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dc-group-title"&gt;Base Colors · 基礎色&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dc-swatches"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="swatch"&gt;&lt;div class="swatch-dot" style="background:#C9A876"&gt;&lt;/div&gt;&lt;div class="swatch-info"&gt;&lt;span class="swatch-name"&gt;香檬金 Champagne Gold&lt;/span&gt;&lt;span class="swatch-hex"&gt;#C9A876&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="swatch"&gt;&lt;div class="swatch-dot" style="background:#A87B4E"&gt;&lt;/div&gt;&lt;div class="swatch-info"&gt;&lt;span class="swatch-name"&gt;焦糖棕 Caramel&lt;/span&gt;&lt;span class="swatch-hex"&gt;#A87B4E&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="swatch"&gt;&lt;div class="swatch-dot" style="background:#D8C3A5"&gt;&lt;/div&gt;&lt;div class="swatch-info"&gt;&lt;span class="swatch-name"&gt;奶茶杏 Latte Beige&lt;/span&gt;&lt;span class="swatch-hex"&gt;#D8C3A5&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="swatch"&gt;&lt;div class="swatch-dot" style="background:#F2E8D8"&gt;&lt;/div&gt;&lt;div class="swatch-info"&gt;&lt;span class="swatch-name"&gt;奶油白 Ivory Cream&lt;/span&gt;&lt;span class="swatch-hex"&gt;#F2E8D8&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dc-group-title"&gt;Accent Colors · 點綴色&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dc-swatches"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="swatch"&gt;&lt;div class="swatch-dot" style="background:#C1693C"&gt;&lt;/div&gt;&lt;div class="swatch-info"&gt;&lt;span class="swatch-name"&gt;陶土橘 Terracotta&lt;/span&gt;&lt;span class="swatch-hex"&gt;#C1693C&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="swatch"&gt;&lt;div class="swatch-dot" style="background:#7A2E2E"&gt;&lt;/div&gt;&lt;div class="swatch-info"&gt;&lt;span class="swatch-name"&gt;酒紅 Burgundy Wine&lt;/span&gt;&lt;span class="swatch-hex"&gt;#7A2E2E&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="swatch"&gt;&lt;div class="swatch-dot" style="background:#4A2E22"&gt;&lt;/div&gt;&lt;div class="swatch-info"&gt;&lt;span class="swatch-name"&gt;可可棕 Chocolate Brown&lt;/span&gt;&lt;span class="swatch-hex"&gt;#4A2E22&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- TRANSPORTATION ACCORDION --&gt;</p>
+<p class="p1">&lt;section id="transport"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;span class="section-label"&gt;Transportation&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 class="section-title"&gt;交通指引&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="ornament"&gt;&lt;span&gt;✦&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="accordion"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="acc-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="acc-trigger" aria-expanded="false"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>🚇 捷運 MRT</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="acc-icon"&gt;▾&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="acc-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;span class="nowrap"&gt;板南線「市政府站」&lt;/span&gt;步行約 8 分鐘&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;span class="nowrap"&gt;松山新店線「台北101/世貿站」&lt;/span&gt;步行約 12 分鐘&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;出站後沿&lt;span class="nowrap"&gt;松仁路&lt;/span&gt;北行即可抵達&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="acc-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="acc-trigger" aria-expanded="false"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>🚌 公車 Bus</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="acc-icon"&gt;▾&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="acc-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;搭乘 &lt;span class="nowrap"&gt;33、38、72、299&lt;/span&gt; 路公車&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;於&lt;span class="nowrap"&gt;「寒舍艾美酒店站」&lt;/span&gt;或&lt;span class="nowrap"&gt;「松仁路口站」&lt;/span&gt;下車&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;步行約 2–3 分鐘即達&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="acc-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="acc-trigger" aria-expanded="false"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>🚗 自行開車 By Car</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="acc-icon"&gt;▾&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="acc-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;導航至「&lt;span class="nowrap"&gt;台北寒舍艾美酒店&lt;/span&gt;」&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;地址：&lt;span class="nowrap"&gt;台北市信義區松仁路38號&lt;/span&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;飯店地下室設有停車場，亦可使用鄰近公共停車場&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="acc-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="acc-trigger" aria-expanded="false"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>🚕 計程車 / 叫車服務 Taxi</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="acc-icon"&gt;▾&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="acc-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;可使用 &lt;span class="nowrap"&gt;Uber、Line Taxi、台灣大車隊&lt;/span&gt; 叫車&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;目的地輸入：&lt;span class="nowrap"&gt;「寒舍艾美酒店」&lt;/span&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;飯店正門設有迎賓車道，下車相當便利&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- RSVP --&gt;</p>
+<p class="p1">&lt;section id="rsvp"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;span class="section-label"&gt;RSVP · 出席回函&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 class="section-title" style="color:#fff;"&gt;期待與您相聚&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="ornament"&gt;&lt;span&gt;✦&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="form-card"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;form id="rsvpForm" onsubmit="submitForm(event)"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 姓名 &amp; Email --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="form-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label class="form-label"&gt;&lt;span&gt;姓名&lt;/span&gt; NAME&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input class="form-input" type="text" id="f-name" name="entry.512433842" placeholder="您的姓名" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label class="form-label"&gt;&lt;span&gt;電子信箱&lt;/span&gt; EMAIL&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input class="form-input" type="email" id="f-email" name="entry.1350810425" placeholder="your@email.com"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 電話 &amp; 關係 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="form-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label class="form-label"&gt;&lt;span&gt;聯絡電話&lt;/span&gt; PHONE&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input class="form-input" type="tel" id="f-phone" name="entry.550336279" placeholder="0912-345-678"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label class="form-label"&gt;&lt;span&gt;與新人關係&lt;/span&gt; RELATIONSHIP&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;select class="form-select" id="f-rel" name="entry.321525737"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value=""&gt;請選擇&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="男方家人"&gt;男方家人&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="女方家人"&gt;女方家人&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="男方同學、好友"&gt;男方同學、好友&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="女方同學、好友"&gt;女方同學、好友&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="男方同事"&gt;男方同事&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="女方同事"&gt;女方同事&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="雙方共同好友"&gt;雙方共同好友&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 出席狀態 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;label class="form-label"&gt;&lt;span&gt;是否出席&lt;/span&gt; ATTENDANCE&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;select class="form-select" id="f-attend" name="entry.742856553"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;option value=""&gt;請選擇&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;option value="出席，絕對到場！"&gt;出席，絕對到場！&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;option value="很遺憾無法出席"&gt;很遺憾無法出席&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;option value="尚未確定"&gt;尚未確定&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 午宴人數 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="form-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label class="form-label"&gt;&lt;span&gt;參加午宴人數（大人）&lt;/span&gt; ADULTS&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input class="form-input" type="number" id="f-adults" name="entry.1217904985" placeholder="0" min="0" oninput="toggleConditional()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label class="form-label"&gt;&lt;span&gt;參加午宴人數（小孩）&lt;/span&gt; CHILDREN&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input class="form-input" type="number" id="f-children" name="entry.1582645283" placeholder="0" min="0" oninput="toggleConditional()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 條件顯示區塊 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="conditional-fields hidden" id="conditionalFields"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="form-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;label class="form-label"&gt;&lt;span&gt;飲食需求&lt;/span&gt; DIETARY&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;select class="form-select" id="f-diet" name="entry.263539372"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option value=""&gt;請選擇&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option value="葷食"&gt;葷食&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option value="素食"&gt;素食&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option value="海鮮過敏"&gt;海鮮過敏&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option value="堅果過敏"&gt;堅果過敏&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option value="其他過敏或限制"&gt;其他過敏或限制&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option value="無特殊需求"&gt;無特殊需求&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;label class="form-label"&gt;&lt;span&gt;是否需要兒童椅&lt;/span&gt; HIGH CHAIR&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;select class="form-select" id="f-chair" name="entry.2144421356"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option value=""&gt;請選擇&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option value="是"&gt;是&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option value="否"&gt;否&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 備註 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;label class="form-label"&gt;&lt;span&gt;備註（給新人的話）&lt;/span&gt; MESSAGE&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;textarea class="form-textarea" id="f-note" name="entry.318159861" placeholder="有任何話想告訴我們，歡迎留言 ♡"&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 隱藏欄位 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;input type="hidden" id="f-extra" name="entry.1733585708" value=""&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button type="submit" class="btn-submit"&gt;送出回函 · SUBMIT RSVP&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/form&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="form-success" id="formSuccess"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:2rem;margin-bottom:1rem;"&gt;✦&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>感謝您的回覆！&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span style="font-size:.95rem;opacity:.8;"&gt;We look forward to celebrating with you.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- FOOTER --&gt;</p>
+<p class="p1">&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--latte);margin-bottom:.8rem;letter-spacing:.12em;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>Duke &lt;span style="font-style:italic;color:var(--champagne);"&gt;&amp;&lt;/span&gt; Abby</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;September 26, 2026 · &lt;strong&gt;&lt;span class="nowrap"&gt;台北寒舍艾美酒店&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p style="margin-top:.8rem;font-size:.72rem;letter-spacing:.1em;"&gt;Made with ♡&lt;/p&gt;</p>
+<p class="p1">&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- HIDDEN IFRAME --&gt;</p>
+<p class="p1">&lt;iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"&gt;&lt;/iframe&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// ── NAV TOGGLE ──</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('navToggle').addEventListener('click', function() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('navLinks').classList.toggle('open');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.querySelectorAll('#navLinks a').forEach(a =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>a.addEventListener('click', () =&gt; document.getElementById('navLinks').classList.remove('open'));</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// ── COUNTDOWN ──</p>
+<p class="p1"><span class="Apple-converted-space">  </span>(function countdown() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const target = new Date('2026-09-26T12:00:00+08:00').getTime();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function tick() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const now = Date.now();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const diff = target - now;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (diff &lt;= 0) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>['cd-days','cd-hours','cd-mins','cd-secs'].forEach(id =&gt; document.getElementById(id).textContent = '00');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const d = Math.floor(diff / 86400000);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const h = Math.floor((diff % 86400000) / 3600000);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const m = Math.floor((diff % 3600000) / 60000);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const s = Math.floor((diff % 60000) / 1000);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('cd-days').textContent<span class="Apple-converted-space">  </span>= String(d).padStart(3,'0');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('cd-hours').textContent = String(h).padStart(2,'0');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('cd-mins').textContent<span class="Apple-converted-space">  </span>= String(m).padStart(2,'0');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('cd-secs').textContent<span class="Apple-converted-space">  </span>= String(s).padStart(2,'0');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tick();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>setInterval(tick, 1000);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>})();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// ── ACCORDION ──</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.querySelectorAll('.acc-trigger').forEach(btn =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.addEventListener('click', function() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const item = this.closest('.acc-item');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const isOpen = item.classList.contains('open');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// close all</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.querySelectorAll('.acc-item').forEach(i =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>i.classList.remove('open');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>i.querySelector('.acc-trigger').setAttribute('aria-expanded','false');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!isOpen) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>item.classList.add('open');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.setAttribute('aria-expanded','true');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// ── CONDITIONAL FIELDS ──</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function toggleConditional() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const adults = parseInt(document.getElementById('f-adults').value) || 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const children = parseInt(document.getElementById('f-children').value) || 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const cf = document.getElementById('conditionalFields');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (adults &gt; 0 || children &gt; 0) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cf.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cf.classList.add('visible');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cf.classList.remove('visible');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cf.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// ── FORM SUBMIT (Hidden iframe technique) ──</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function submitForm(e) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const form = document.getElementById('rsvpForm');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const ACTION = 'https://docs.google.com/forms/d/e/1FAIpQLScTlgf8LWp_8aVC0WPl6GtruQY7T4v7sng3tUPfdCOIqXS3-A/formResponse';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Build query string from form fields</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const fields = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'entry.512433842': document.getElementById('f-name').value,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'entry.1350810425': document.getElementById('f-email').value,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'entry.550336279': document.getElementById('f-phone').value,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'entry.321525737': document.getElementById('f-rel').value,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'entry.742856553': document.getElementById('f-attend').value,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'entry.1217904985': document.getElementById('f-adults').value,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'entry.1582645283': document.getElementById('f-children').value,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'entry.263539372': document.getElementById('f-diet').value,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'entry.2144421356': document.getElementById('f-chair').value,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'entry.318159861': document.getElementById('f-note').value,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'entry.1733585708': document.getElementById('f-extra').value,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const params = Object.entries(fields)</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.filter(([,v]) =&gt; v !== '')</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.map(([k,v]) =&gt; encodeURIComponent(k) + '=' + encodeURIComponent(v))</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.join('&amp;');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const iframe = document.getElementById('hidden_iframe');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>iframe.onload = function() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>form.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('formSuccess').classList.add('show');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Create a temporary form and submit to iframe</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const tempForm = document.createElement('form');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tempForm.method = 'POST';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tempForm.action = ACTION;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tempForm.target = 'hidden_iframe';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tempForm.style.display = 'none';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>Object.entries(fields).forEach(([k, v]) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (v === '') return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const input = document.createElement('input');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>input.type = 'hidden';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>input.name = k;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>input.value = v;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>tempForm.appendChild(input);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.body.appendChild(tempForm);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tempForm.submit();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.body.removeChild(tempForm);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Fallback success after 2s in case iframe onload doesn't fire (cross-origin)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>form.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('formSuccess').classList.add('show');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}, 2000);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
